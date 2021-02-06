@@ -15,7 +15,7 @@ There are 2 variants of this biome:
   - Has patches of white leaf piles.
   - Has patches of white and light gray mushrooms.
 
-They both generate in the Overworld.
+They both generate in the Overworld as frequently as normal forests, but this value can be changed in the mod configuration.
 
 ***
 
@@ -28,7 +28,7 @@ Originally from *Minecraft Dungeons*, the Pumpkin Pastures are fields of autumna
 There is only 1 variant of this biome:
 - **Pumpkin Pastures** (`wild_explorer:pumpkin_pastures`)
 
-It generates in the Overworld.
+It generates in the Overworld as frequently as normal forests, but this value can be changed in the mod configuration.
 
 ***
 
@@ -38,8 +38,44 @@ It generates in the Overworld.
 These biomes are new variants of the vanilla Nether forests with taller fungi and more dramatic landscapes.
 
 ### Details
-There are 2 versions of the biome:
+There are 2 variants of the biome:
 - **Tall Crimson Forest** (`wild_explorer:tall_crimson_forest`)
 - **Tall Warped Forest** (`wild_explorer:tall_warped_forest`)
 
 They both generate in the Nether.
+
+***
+
+## Galleries
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/protanopian_gallery.png)
+
+These biomes are new variants of the Nether Wastes with huge mushrooms on the floor and the ceiling.
+
+### Details
+There are 3 variants of the biome:
+- **Tritanopian Gallery** (`wild_explorer:tritanopian_gallery`)
+  - Has patches of pink and cyan mushrooms.
+  - Has huge pink and cyan mushrooms on the floor and the ceiling.
+- **Achromatopsian Gallery** (`wild_explorer:achromatopsian_gallery`)
+  - Has patches of white, light gray, gray and black mushrooms.
+  - Has huge black and gray mushrooms on the floor.
+  - Has huge white and light gray mushrooms on the ceiling.
+- **Protanopian Gallery** (`wild_explorer:protanopian_gallery`)
+  - Has patches of white, light gray, gray and black mushrooms.
+  - Has huge brown, yellow and blue mushrooms on the floor and the ceiling.
+
+They all generate in the Nether.
+
+***
+
+## Dark Amaranth Forest
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/dark_amaranth_forest.png)
+
+The Dark Amaranth Forest gives a spooky turn on some parts of your end-game exploration. Filled with tall amaranth fungi, this forest is home to spiders and cave spiders
+
+### Details
+There are 2 variants of the biome:
+- **Dark Amaranth Forest** (`wild_explorer:dark_amaranth_forest`)
+- **Tall Dark Amaranth Forest** (`wild_explorer:tall_dark_amaranth_forest`)
+
+They all generate in the Ender.
