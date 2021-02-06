@@ -15,7 +15,7 @@ There are 2 variants of this biome:
   - Has patches of white leaf piles.
   - Has patches of white and light gray mushrooms.
 
-They both generate in the Overworld as frequently as normal forests, but this value can be changed in the mod configuration.
+They both generate in the Overworld as frequently as normal forests, but this frequency can be changed in the mod's configuration.
 
 ***
 
@@ -28,7 +28,7 @@ Originally from *Minecraft Dungeons*, the Pumpkin Pastures are fields of autumna
 There is only 1 variant of this biome:
 - **Pumpkin Pastures** (`wild_explorer:pumpkin_pastures`)
 
-It generates in the Overworld as frequently as normal forests, but this value can be changed in the mod configuration.
+It generates in the Overworld as frequently as normal forests, but this frequency can be changed in the mod's configuration.
 
 ***
 
@@ -78,4 +78,4 @@ There are 2 variants of the biome:
 - **Dark Amaranth Forest** (`wild_explorer:dark_amaranth_forest`)
 - **Tall Dark Amaranth Forest** (`wild_explorer:tall_dark_amaranth_forest`)
 
-They all generate in the Ender.
+They both generate in the Ender. Their frequency can be changed in the mod's configuration.
