@@ -1,6 +1,8 @@
-# Welcome to the WildExplorer wiki!
+# Welcome to the Wild Explorer wiki!
 
 ![Wild Explorer](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/header.png)
+
+> Fancy and simplistic animals, biomes, structures and more!
 
 ## Features
 * [Biomes](https://github.com/DawnTeamMC/WildExplorer/wiki/Biomes)
