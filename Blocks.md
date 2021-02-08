@@ -3,7 +3,8 @@
   - [🌴 Palm](#Palm)
   - [🕸️ Dark Amaranth](#Dark-Amaranth)
 - Vegetation
-  - [🍃 Leaf Piles](#Leaf-Piles)
+  - ~~[🍃 Piles](#Piles)~~
+  - ~~[🍄 Colored Mushrooms](#Colored-Mushrooms)~~
 
 # Wood and Hyphae
 
