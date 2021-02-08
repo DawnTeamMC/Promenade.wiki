@@ -10,7 +10,7 @@
 ## Cherry Oak Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pink_cherry_oak_forest.png)
 
-Inspired by the beautiful and worldwide-known *sakura trees*, this flourishing pink and white biome is home to the new **cherry oak wood type**.
+Inspired by the beautiful and worldwide-known *sakura trees*, this flourishing pink and white biome is home to the new **cherry oak wood type**. 🌸
 
 ### Details
 There are 2 variants of this biome:
@@ -28,7 +28,7 @@ They both generate in the Overworld as frequently as normal forests, but this fr
 ## Pumpkin Pastures
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pumpkin_pastures.png)
 
-Originally from *Minecraft Dungeons*, the Pumpkin Pastures are fields of autumnal vegetation with more beehives and patches of pumpkins than usual.
+Originally from *Minecraft Dungeons*, the Pumpkin Pastures are fields of autumnal vegetation with more beehives and patches of pumpkins than usual. 🍂
 
 ### Details
 There is only 1 variant of this biome:
@@ -51,7 +51,7 @@ They both generate in the Nether.
 ## Galleries
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/protanopian_gallery.png)
 
-These biomes are new variants of the Nether Wastes with huge mushrooms on the floor and the ceiling.
+These biomes are new variants of the Nether Wastes with huge mushrooms on the floor and the ceiling. 🍄
 
 ### Details
 There are 3 variants of the biome:
@@ -71,7 +71,7 @@ They all generate in the Nether.
 ## Dark Amaranth Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/dark_amaranth_forest.png)
 
-The Dark Amaranth Forest gives a spooky turn on some parts of your end-game exploration. Filled with tall amaranth fungi, this forest is home to spiders and cave spiders
+The Dark Amaranth Forest gives a spooky turn on some parts of your end-game exploration. Filled with tall amaranth fungi, this forest is home to spiders and cave spiders. 🕸️
 
 ### Details
 There are 2 variants of the biome:
