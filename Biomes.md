@@ -1,4 +1,9 @@
 # Biomes
+* [Cherry Oak Forest](#Cherry_Oak_Forest)
+* [Pumpkin Pastures](#Pumpkin_Pastures)
+* [Taller Nether Forests](#Taller_Nether_Forests)
+* [Dark Amaranth Forest](#Dark_Amaranth_Forest)
+
 ## Cherry Oak Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pink_cherry_oak_forest.png)
 
