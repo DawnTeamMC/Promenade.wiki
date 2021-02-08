@@ -1,13 +1,11 @@
-- The Overworld
+- Biomes
   - [Cherry Oak Forest](#Cherry-Oak-Forest)
   - [Pumpkin Pastures](#Pumpkin-Pastures)
-- The Nether
   - [Taller Nether Forests](#Taller-Nether-Forests)
   - [Galleries](#Galleries)
-- The Ender
   - [Dark Amaranth Forest](#Dark-Amaranth-Forest)
 
-# The Overworld
+# Biomes
 
 ## Cherry Oak Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pink_cherry_oak_forest.png)
@@ -37,8 +35,6 @@ There is only 1 variant of this biome:
 - **Pumpkin Pastures** (`wild_explorer:pumpkin_pastures`)
 
 It generates in the Overworld as frequently as normal forests, but this frequency can be changed in the mod's configuration.
-
-# The Nether
 
 ## Taller Nether Forests
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/tall_crimson_forest.png)
@@ -71,8 +67,6 @@ There are 3 variants of the biome:
   - Has huge brown, yellow and blue mushrooms on the floor and the ceiling.
 
 They all generate in the Nether.
-
-# The Ender
 
 ## Dark Amaranth Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/dark_amaranth_forest.png)
