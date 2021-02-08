@@ -1,9 +1,9 @@
 - Biomes
-  - [Cherry Oak Forest](#Cherry-Oak-Forest)
-  - [Pumpkin Pastures](#Pumpkin-Pastures)
-  - [Taller Nether Forests](#Taller-Nether-Forests)
-  - [Galleries](#Galleries)
-  - [Dark Amaranth Forest](#Dark-Amaranth-Forest)
+  - [🌸 Cherry Oak Forest](#Cherry-Oak-Forest)
+  - [🍂 Pumpkin Pastures](#Pumpkin-Pastures)
+  - [🐽 Taller Nether Forests](#Taller-Nether-Forests)
+  - [🍄 Galleries](#Galleries)
+  - [🕸️ Dark Amaranth Forest](#Dark-Amaranth-Forest)
 
 # Biomes
 
@@ -39,7 +39,7 @@ It generates in the Overworld as frequently as normal forests, but this frequenc
 ## Taller Nether Forests
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/tall_crimson_forest.png)
 
-These biomes are new variants of the vanilla Nether forests with taller fungi and more dramatic landscapes.
+These biomes are new variants of the vanilla Nether forests with taller fungi and more dramatic landscapes. 🐽
 
 ### Details
 There are 2 variants of the biome:
