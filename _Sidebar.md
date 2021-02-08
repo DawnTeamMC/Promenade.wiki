@@ -3,4 +3,4 @@
 * [Home](https://github.com/DawnTeamMC/WildExplorer/wiki/Home)
 
 ## Features
-* [Biomes](https://github.com/DawnTeamMC/WildExplorer/wiki/Biomes)
+* [World Generation](https://github.com/DawnTeamMC/WildExplorer/wiki/World-Generation)
