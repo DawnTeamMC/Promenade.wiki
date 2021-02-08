@@ -5,4 +5,4 @@
 > Fancy and simplistic animals, biomes, structures and more!
 
 ## Features
-* [Biomes](https://github.com/DawnTeamMC/WildExplorer/wiki/Biomes)
+* 🍁 [World Generation](https://github.com/DawnTeamMC/WildExplorer/wiki/World-Generation)
