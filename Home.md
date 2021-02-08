@@ -7,3 +7,4 @@
 ## Features
 * [🦆 Animals](https://github.com/DawnTeamMC/WildExplorer/wiki/Animals)
 * [🍁 World Generation](https://github.com/DawnTeamMC/WildExplorer/wiki/World-Generation)
+* [🪵 Blocks](https://github.com/DawnTeamMC/WildExplorer/wiki/Blocks)
