@@ -6,6 +6,7 @@
   - [🕸️ Dark Amaranth Forest](#Dark-Amaranth-Forest)
 - World Features
   - [🪨 Blunite and Carbonite](#Blunite-and-Carbonite)
+  - [🌴 Palm Trees](#Palm-Trees)
 
 # Biomes
 
@@ -87,6 +88,13 @@ They both generate in the Ender. Their frequency can be changed in the mod's con
 ## Blunite and Carbonite
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/blunite_and_carbonite.png)
 
-The Blunite and the Carbonite are two new igneous rocks of blue and black colors respectively.
+The blunite and carbonite blocks are two new igneous rocks of blue and black colors respectively. They generate as frequently as other igneous rocks (andesite, granite, diorite...). 🪨
 
-They can be crafted or cut into slabs, stairs, walls or into polished blocks, slabs and stairs.
+They can be crafted or cut into slabs, stairs, walls or into polished blocks, slabs and stairs. 
+
+## Palm Trees
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/palm_trees.png)
+
+Palm trees generate in biomes with desert vegetation. Their leaves can drop bananas and their trunk can be crafted into palm wood blocks. 🌴
+
+## Blueberry Bushes
