@@ -14,7 +14,7 @@
 ## Cherry Oak Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pink_cherry_oak_forest.png)
 
-Inspired by the beautiful and worldwide-known *sakura trees*, this flourishing pink and white biome is home to the new **cherry oak wood type**. 🌸
+Inspired by the beautiful and worldwide-known sakura trees, this flourishing pink and white biome is home to the new [**cherry oak wood type**](https://github.com/DawnTeamMC/WildExplorer/wiki/Blocks#cherry-oak). 🌸
 
 ### Details
 There are 2 variants of this biome:
@@ -32,7 +32,7 @@ They both generate in the Overworld as frequently as normal forests, but this fr
 ## Pumpkin Pastures
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pumpkin_pastures.png)
 
-Originally from *Minecraft Dungeons*, the Pumpkin Pastures are fields of autumnal vegetation with more beehives and patches of pumpkins than usual. 🍂
+Originally from *Minecraft Dungeons*, the Pumpkin Pastures are fields of **autumnal vegetation** with more beehives and patches of pumpkins than usual. 🍂
 
 ### Details
 There is only 1 variant of this biome:
@@ -43,7 +43,7 @@ It generates in the Overworld as frequently as normal forests, but this frequenc
 ## Taller Nether Forests
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/tall_crimson_forest.png)
 
-These biomes are new variants of the vanilla Nether forests with taller fungi and more dramatic landscapes. 🐽
+These biomes are new variants of the vanilla Nether forests with **taller fungi** and more **dramatic landscapes**. 🐽
 
 ### Details
 There are 2 variants of the biome:
@@ -75,7 +75,7 @@ They all generate in the Nether.
 ## Dark Amaranth Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/dark_amaranth_forest.png)
 
-The Dark Amaranth Forest gives a spooky turn on some parts of your end-game exploration. Filled with tall amaranth fungi, this forest is home to spiders and cave spiders. 🕸️
+The Dark Amaranth Forest gives a spooky turn on some parts of your end-game exploration. Filled with **tall amaranth fungi**, this forest is home to spiders and cave spiders. The [**dark amaranth hyphae type**](https://github.com/DawnTeamMC/WildExplorer/wiki/Blocks#dark-amaranth) gives a unique dark purple color palette to use in your builds. 🕸️
 
 ### Details
 There are 2 variants of the biome:
@@ -96,7 +96,7 @@ They can be crafted or cut into slabs, stairs, walls or into polished blocks, sl
 ## Palm Trees
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/palm_trees.png)
 
-Palm trees generate in biomes with desert vegetation. Their leaves can drop bananas and their trunk can be crafted into palm wood blocks. 🌴
+Palm trees generate in biomes with desert vegetation. Their leaves can drop **bananas** and their trunk can be crafted into [**palm wood blocks**](https://github.com/DawnTeamMC/WildExplorer/wiki/Blocks#palm). 🌴
 
 ## Blueberry Bushes
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/blueberry_bushes.png)
