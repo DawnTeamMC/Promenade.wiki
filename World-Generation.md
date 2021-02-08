@@ -7,6 +7,7 @@
 - World Features
   - [🪨 Blunite and Carbonite](#Blunite-and-Carbonite)
   - [🌴 Palm Trees](#Palm-Trees)
+  - [🫐 Blueberry Bushes](#Blueberry-Bushes)
 
 # Biomes
 
@@ -98,3 +99,6 @@ They can be crafted or cut into slabs, stairs, walls or into polished blocks, sl
 Palm trees generate in biomes with desert vegetation. Their leaves can drop bananas and their trunk can be crafted into palm wood blocks. 🌴
 
 ## Blueberry Bushes
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/blueberry_bushes.png)
+
+Bluberry bushes generate in the biomes where sweet berry bushes can be found. 🫐
