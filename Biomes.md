@@ -1,4 +1,3 @@
-# Biomes
 - The Overworld
   - [Cherry Oak Forest](#Cherry-Oak-Forest)
   - [Pumpkin Pastures](#Pumpkin-Pastures)
@@ -7,6 +6,8 @@
   - [Galleries](#Galleries)
 - The Ender
   - [Dark Amaranth Forest](#Dark-Amaranth-Forest)
+
+# The Overworld
 
 ## Cherry Oak Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pink_cherry_oak_forest.png)
@@ -26,8 +27,6 @@ There are 2 variants of this biome:
 
 They both generate in the Overworld as frequently as normal forests, but this frequency can be changed in the mod's configuration.
 
-***
-
 ## Pumpkin Pastures
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pumpkin_pastures.png)
 
@@ -39,7 +38,7 @@ There is only 1 variant of this biome:
 
 It generates in the Overworld as frequently as normal forests, but this frequency can be changed in the mod's configuration.
 
-***
+# The Nether
 
 ## Taller Nether Forests
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/tall_crimson_forest.png)
@@ -52,8 +51,6 @@ There are 2 variants of the biome:
 - **Tall Warped Forest** (`wild_explorer:tall_warped_forest`)
 
 They both generate in the Nether.
-
-***
 
 ## Galleries
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/protanopian_gallery.png)
@@ -75,7 +72,7 @@ There are 3 variants of the biome:
 
 They all generate in the Nether.
 
-***
+# The Ender
 
 ## Dark Amaranth Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/dark_amaranth_forest.png)
