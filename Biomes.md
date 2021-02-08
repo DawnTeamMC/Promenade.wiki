@@ -1,8 +1,12 @@
 # Biomes
-* [Cherry Oak Forest](#Cherry-Oak-Forest)
-* [Pumpkin Pastures](#Pumpkin-Pastures)
-* [Taller Nether Forests](#Taller-Nether-Forests)
-* [Dark Amaranth Forest](#Dark-Amaranth-Forest)
+- The Overworld
+  - [Cherry Oak Forest](#Cherry-Oak-Forest)
+  - [Pumpkin Pastures](#Pumpkin-Pastures)
+- The Nether
+  - [Taller Nether Forests](#Taller-Nether-Forests)
+  - [Galleries](#Galleries)
+- The Ender
+  - [Dark Amaranth Forest](#Dark-Amaranth-Forest)
 
 ## Cherry Oak Forest
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/pink_cherry_oak_forest.png)
