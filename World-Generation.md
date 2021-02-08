@@ -4,6 +4,8 @@
   - [🐽 Taller Nether Forests](#Taller-Nether-Forests)
   - [🍄 Galleries](#Galleries)
   - [🕸️ Dark Amaranth Forest](#Dark-Amaranth-Forest)
+- World Features
+  - [🪨 Blunite and Carbonite](#Blunite-and-Carbonite)
 
 # Biomes
 
@@ -79,3 +81,12 @@ There are 2 variants of the biome:
 - **Tall Dark Amaranth Forest** (`wild_explorer:tall_dark_amaranth_forest`)
 
 They both generate in the Ender. Their frequency can be changed in the mod's configuration.
+
+# World Features
+
+## Blunite and Carbonite
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/blunite_and_carbonite.png)
+
+The Blunite and the Carbonite are two new igneous rocks of blue and black colors respectively.
+
+They can be crafted or cut into slabs, stairs, walls or into polished blocks, slabs and stairs.
