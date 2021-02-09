@@ -2,9 +2,11 @@
   - [🌸 Cherry Oak](#Cherry-Oak)
   - [🌴 Palm](#Palm)
   - [🕸️ Dark Amaranth](#Dark-Amaranth)
+<!--
 - Vegetation
-  - ~~[🍃 Piles](#Piles)~~
-  - ~~[🍄 Colored Mushrooms](#Colored-Mushrooms)~~
+  - [🍃 Piles](#Piles)
+  - [🍄 Colored Mushrooms](#Colored-Mushrooms)
+-->
 
 # Wood and Hyphae
 
