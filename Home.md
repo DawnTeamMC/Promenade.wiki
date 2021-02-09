@@ -5,7 +5,7 @@
 > Fancy and simplistic animals, biomes, structures and more!
 
 ## Features
-* [🦆 Animals](https://github.com/DawnTeamMC/WildExplorer/wiki/Animals)
-* [🍁 World Generation](https://github.com/DawnTeamMC/WildExplorer/wiki/World-Generation)
 * [🪵 Blocks](https://github.com/DawnTeamMC/WildExplorer/wiki/Blocks)
+* [🍁 World Generation](https://github.com/DawnTeamMC/WildExplorer/wiki/World-Generation)
+* [🦆 Animals](https://github.com/DawnTeamMC/WildExplorer/wiki/Animals)
 * ~~[⛺ Structures](https://github.com/DawnTeamMC/WildExplorer/wiki/Structures)~~
