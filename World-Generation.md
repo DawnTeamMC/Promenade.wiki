@@ -101,4 +101,4 @@ Palm trees generate in biomes with desert vegetation. Their leaves can drop **ba
 ## Blueberry Bushes
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/blueberry_bushes.png)
 
-Bluberry bushes generate in the biomes where sweet berry bushes can be found. 🫐
+Blueberry bushes generate in the biomes where sweet berry bushes can be found. 🫐
