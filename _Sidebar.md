@@ -2,6 +2,6 @@
 
 ## Features
 * [🪵 Blocks](https://github.com/DawnTeamMC/WildExplorer/wiki/Blocks)
-* [🦆 Animals](https://github.com/DawnTeamMC/WildExplorer/wiki/Animals)
 * [🍁 World Generation](https://github.com/DawnTeamMC/WildExplorer/wiki/World-Generation)
+* [🦆 Animals](https://github.com/DawnTeamMC/WildExplorer/wiki/Animals)
 * ~~[⛺ Structures](https://github.com/DawnTeamMC/WildExplorer/wiki/Structures)~~
