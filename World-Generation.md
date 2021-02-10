@@ -8,6 +8,8 @@
   - [🪨 Blunite and Carbonite](#Blunite-and-Carbonite)
   - [🌴 Palm Trees](#Palm-Trees)
   - [🫐 Blueberry Bushes](#Blueberry-Bushes)
+- Structures
+  - [🧙 Witch Huts](#Witch-Huts)
 
 # Biomes
 
@@ -102,3 +104,10 @@ Palm trees generate in biomes with desert vegetation. Their leaves can drop **ba
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/blueberry_bushes.png)
 
 Blueberry bushes generate in the biomes where sweet berry bushes can be found. 🫐
+
+# Structures
+
+## Witch Huts
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/witch_hut.png)
+
+Witch Huts can be found in dark oak forests. It contains a witch and a barrel with several brewing-related loots. 🧙
