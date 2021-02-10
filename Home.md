@@ -8,4 +8,4 @@
 * [🪵 Blocks](https://github.com/DawnTeamMC/WildExplorer/wiki/Blocks)
 * [🍁 World Generation](https://github.com/DawnTeamMC/WildExplorer/wiki/World-Generation)
 * [🦆 Animals](https://github.com/DawnTeamMC/WildExplorer/wiki/Animals)
-<!-- * [⛺ Structures](https://github.com/DawnTeamMC/WildExplorer/wiki/Structures) -->
+* [⛺ Structures](https://github.com/DawnTeamMC/WildExplorer/wiki/Structures)
