@@ -1,4 +1,4 @@
-# [![Promenade](https://raw.githubusercontent.com/DawnTeamMC/Promenade/master/promenade/header.png)](https://github.com/DawnTeamMC/Promenade/wiki/Home)
+# [![Promenade](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/promenade/header.png)](https://github.com/DawnTeamMC/Promenade/wiki/Home)
 
 ## Features
 * [🍂 World Generation](https://github.com/DawnTeamMC/Promenade/wiki/World-Generation)
