@@ -3,7 +3,7 @@
 * [Modrinth](https://modrinth.com/mod/wild_explorer)
 
 ## Our other mods
-* [🍄 Mubble](https://github.com/DawnTeamMC/Mubble/wiki)
+* [🥪 Culinaire](https://github.com/DawnTeamMC/Culinaire/wiki)
 * [🧱 NookBuild](https://github.com/DawnTeamMC/NookBuild/wiki)
-* [🥪 Common Expansion: Foodstuffs](https://github.com/DawnTeamMC/CommonExpansionFoodstuffs/wiki)
-* [🌙 Dawn API](https://github.com/DawnTeamMC/DawnAPI/wiki)
+* [🍄 Mubble](https://github.com/DawnTeamMC/Mubble/wiki)
+* [🌙 Dawn API](https://github.com/DawnTeamMC/DawnAPI/wiki) (library)
