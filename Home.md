@@ -1,10 +1,10 @@
-# Welcome to the Wild Explorer wiki!
+# Welcome to the Promenade wiki!
 
-![Wild Explorer](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/header.png)
+![Wild Explorer](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/promenade/header.png)
 
 > Fancy and simplistic animals, biomes, structures and more!
 
 ## Features
-* [🍂 World Generation](https://github.com/DawnTeamMC/WildExplorer/wiki/World-Generation)
-* [🪵 Blocks](https://github.com/DawnTeamMC/WildExplorer/wiki/Blocks)
-* [🦆 Animals](https://github.com/DawnTeamMC/WildExplorer/wiki/Animals)
+* [🍂 World Generation](https://github.com/DawnTeamMC/Promenade/wiki/World-Generation)
+* [🪵 Blocks](https://github.com/DawnTeamMC/Promenade/wiki/Blocks)
+* [🦆 Animals](https://github.com/DawnTeamMC/Promenade/wiki/Animals)
