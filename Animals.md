@@ -4,7 +4,7 @@
 # Birds
 
 ## Ducks
-![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/wild_explorer/screenshots/ducks.png)
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/promenade/screenshots/ducks.png)
 
 The ducks are webbed birds that fall slower than other animals. They like to eat seeds. It will drop feathers and duck food upon dying. 🦆
 
