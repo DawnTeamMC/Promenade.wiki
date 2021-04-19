@@ -1,6 +1,6 @@
 ## Links
-* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wild-explorer)
-* [Modrinth](https://modrinth.com/mod/wild_explorer)
+* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/promenade)
+* [Modrinth](https://modrinth.com/mod/promenade)
 
 ## Our other mods
 * [🥪 Culinaire](https://github.com/DawnTeamMC/Culinaire/wiki)
